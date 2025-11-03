@@ -1,0 +1,214 @@
+{
+  "events": [
+    {
+      "id": "event-001",
+      "name": "Paro Nacional por Justicia de Género",
+      "type": "strike",
+      "status": "confirmed",
+      "scheduledAt": "2025-11-25T08:00:00Z",
+      "endTime": "2025-11-25T18:00:00Z",
+      "location": {
+        "city": "Ciudad de México",
+        "region": "CDMX",
+        "mainPoint": "Zócalo",
+        "meetingPoints": ["Zócalo", "Ángel de la Independencia", "Monumento a la Revolución"],
+        "coordinates": {
+          "latitude": 19.4326,
+          "longitude": -99.1332
+        }
+      },
+      "description": "Paro nacional para exigir justicia por feminicidios y violencia de género. Se espera participación masiva de mujeres y colectivos",
+      "organizers": ["Colectivo Justicia Feminista", "Asociación Nacional de Mujeres", "Red de Colectivos LGBTQ+"],
+      "expectedParticipants": 500000,
+      "safetyTips": [
+        "Lleva identificación y teléfonos de emergencia",
+        "Informar a alguien sobre tu ubicación",
+        "Usar ropa cómoda y calzado apropiado",
+        "Llevar agua y protección solar",
+        "Tener comunicación con grupo de amigos"
+      ],
+      "resources": [
+        {
+          "title": "Centro de Cuidados Feministas",
+          "location": "Paseo de la Reforma",
+          "phone": "+52 55 1234 5678"
+        },
+        {
+          "title": "Legal Support Hotline",
+          "type": "phone",
+          "contact": "+52 55 8765 4321"
+        }
+      ],
+      "updates": [
+        {
+          "timestamp": "2025-11-03T10:00:00Z",
+          "message": "Evento confirmado. Solicitud de permisos en trámite"
+        },
+        {
+          "timestamp": "2025-11-02T15:00:00Z",
+          "message": "Se espera participación de 15 estados del país"
+        }
+      ],
+      "tags": ["justicia", "género", "mujeres", "derechos"],
+      "platform": "nacional",
+      "createdAt": "2025-10-20T08:00:00Z",
+      "updatedAt": "2025-11-03T12:00:00Z"
+    },
+    {
+      "id": "event-002",
+      "name": "Marcha por Desaparecidos",
+      "type": "march",
+      "status": "confirmed",
+      "scheduledAt": "2025-11-20T10:00:00Z",
+      "endTime": "2025-11-20T16:00:00Z",
+      "location": {
+        "city": "Ciudad de México",
+        "region": "CDMX",
+        "mainPoint": "Monumento a la Revolución",
+        "meetingPoints": ["Monumento a la Revolución", "Cámara de Diputados", "Explanada del Palacio Nacional"],
+        "coordinates": {
+          "latitude": 19.4272,
+          "longitude": -99.1505
+        }
+      },
+      "description": "Marcha nacional en conmemoración del Día de Muertos dedicada a los desaparecidos. Familiares de víctimas y colectivos de búsqueda",
+      "organizers": ["Frente Nacional por los Desaparecidos", "Madres en Búsqueda de Justicia", "Colectivos de Búsqueda Regional"],
+      "expectedParticipants": 300000,
+      "safetyTips": [
+        "Registrarse con alguien de confianza",
+        "Llevar documentos de identidad",
+        "Tener lista de contactos de emergencia",
+        "Mantenerse hidratado",
+        "Evitar confrontaciones"
+      ],
+      "resources": [
+        {
+          "title": "Punto de Encuentro y Cuidados",
+          "location": "Jardín Botánico, UNAM",
+          "phone": "+52 55 5555 5555"
+        }
+      ],
+      "updates": [
+        {
+          "timestamp": "2025-11-03T08:00:00Z",
+          "message": "Ruta oficial publicada. Cierre de vías a partir de las 8 AM"
+        }
+      ],
+      "tags": ["desaparecidos", "justicia", "búsqueda", "derechos"],
+      "platform": "nacional",
+      "createdAt": "2025-10-15T12:00:00Z",
+      "updatedAt": "2025-11-03T14:00:00Z"
+    },
+    {
+      "id": "event-003",
+      "name": "Paro Educativo Nacional",
+      "type": "strike",
+      "status": "pending",
+      "scheduledAt": "2025-11-28T08:00:00Z",
+      "endTime": "2025-11-28T17:00:00Z",
+      "location": {
+        "city": "Nacional",
+        "region": "Todos los estados",
+        "mainPoint": "Instituciones educativas",
+        "coordinates": null
+      },
+      "description": "Paro del sector educativo para exigir aumento presupuestario para educación pública. Participarán maestros, estudiantes y padres de familia",
+      "organizers": ["SNTE", "CNTE", "Federación de Estudiantes", "Asociación de Padres de Familia"],
+      "expectedParticipants": 1000000,
+      "safetyTips": [
+        "Verificar fechas exactas con escuelas participantes",
+        "Hacer arreglos para cuidado de menores si es necesario",
+        "Llevar protección solar y agua"
+      ],
+      "resources": [
+        {
+          "title": "Centro de Información Educativa",
+          "type": "website",
+          "url": "https://educacion.mx/paro-nov-28"
+        }
+      ],
+      "updates": [
+        {
+          "timestamp": "2025-11-02T10:00:00Z",
+          "message": "Votación de afiliados en progreso. Se espera confirmación final el 5 de noviembre"
+        }
+      ],
+      "tags": ["educación", "presupuesto", "maestros", "estudiantes"],
+      "platform": "nacional",
+      "createdAt": "2025-10-25T14:00:00Z",
+      "updatedAt": "2025-11-03T10:00:00Z"
+    },
+    {
+      "id": "event-004",
+      "name": "Asamblea Nacional de Derechos Humanos",
+      "type": "assembly",
+      "status": "confirmed",
+      "scheduledAt": "2025-11-15T09:00:00Z",
+      "endTime": "2025-11-15T17:00:00Z",
+      "location": {
+        "city": "Oaxaca",
+        "region": "Oaxaca",
+        "mainPoint": "Auditorio Municipal",
+        "coordinates": {
+          "latitude": 17.0632,
+          "longitude": -96.7265
+        }
+      },
+      "description": "Asamblea nacional de organizaciones de derechos humanos para discutir estrategias de incidencia y documentación de violaciones",
+      "organizers": ["Red de Derechos Humanos", "Amnistía Internacional", "Human Rights Watch - México"],
+      "expectedParticipants": 2000,
+      "safetyTips": [
+        "Confirmar asistencia con organizadores",
+        "Llevar credencial de identificación",
+        "Informar itinerario a familia o amigos"
+      ],
+      "resources": [
+        {
+          "title": "Información de Registro",
+          "url": "https://derechoshumanos.org/asamblea-nov-15"
+        }
+      ],
+      "updates": [],
+      "tags": ["derechos", "humanos", "documentación", "incidencia"],
+      "platform": "regional",
+      "createdAt": "2025-09-30T08:00:00Z",
+      "updatedAt": "2025-11-03T09:00:00Z"
+    },
+    {
+      "id": "event-005",
+      "name": "Jornada de Limpieza Ambiental",
+      "type": "action",
+      "status": "confirmed",
+      "scheduledAt": "2025-11-09T08:00:00Z",
+      "endTime": "2025-11-09T14:00:00Z",
+      "location": {
+        "city": "Múltiples ciudades",
+        "region": "Nacional",
+        "mainPoint": "Áreas verdes y playas",
+        "coordinates": null
+      },
+      "description": "Jornada nacional de limpieza ambiental coordinada por activistas ecológicos. Voluntarios se reunirán en espacios públicos",
+      "organizers": ["Movimiento Ecologista Nacional", "Greenpeace México", "Amigos de la Tierra"],
+      "expectedParticipants": 100000,
+      "safetyTips": [
+        "Usar guantes y protección",
+        "Llevar agua y refrigerios",
+        "Trabajar en grupos"
+      ],
+      "resources": [
+        {
+          "title": "Puntos de Concentración",
+          "url": "https://ecologia.mx/limpieza-nov-9"
+        }
+      ],
+      "updates": [],
+      "tags": ["ambiente", "ecología", "voluntariado", "acción"],
+      "platform": "nacional",
+      "createdAt": "2025-10-10T10:00:00Z",
+      "updatedAt": "2025-11-03T08:00:00Z"
+    }
+  ],
+  "timestamp": "2025-11-03T15:00:00Z",
+  "version": "1.0",
+  "lastUpdated": "2025-11-03T15:00:00Z"
+}

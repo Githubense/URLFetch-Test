@@ -1,0 +1,187 @@
+{
+  "movements": [
+    {
+      "id": "mov-001",
+      "hashtag": "#JusticiaPara",
+      "title": "Justicia para Víctimas de Violencia",
+      "description": "Movimiento nacional que demanda justicia para víctimas de violencia de género, desapariciones forzadas y homicidios. Busca reformas legales y castigo a perpetradores",
+      "summary": "Red de colectivos exigiendo justicia y reformas al sistema judicial mexicano",
+      "status": "active",
+      "trend": "growing",
+      "followers": 342156,
+      "tags": ["justicia", "violencia", "derechos", "reforma"],
+      "resources": [
+        {
+          "title": "Base de datos de casos",
+          "url": "https://justiciaparatodos.org/casos",
+          "type": "database"
+        },
+        {
+          "title": "Red de apoyo a víctimas",
+          "url": "https://justiciaparatodos.org/apoyo",
+          "type": "support"
+        }
+      ],
+      "socialMedia": {
+        "twitter": "@JusticiaPara_MX",
+        "instagram": "@justiciaparamx",
+        "tiktok": "@justiciaparamx"
+      },
+      "createdAt": "2023-01-15T10:00:00Z",
+      "updatedAt": "2025-11-03T12:00:00Z"
+    },
+    {
+      "id": "mov-002",
+      "hashtag": "#ActivismoAmbiental",
+      "title": "Activismo Ambiental Mexicano",
+      "description": "Movimiento por la protección del medio ambiente mexicano, combate al cambio climático y defensa de territorios indígenas. Enfoque en deforestación, contaminación y megaproyectos",
+      "summary": "Frentes ecológicos unidos por la protección de ecosistemas y derechos ambientales",
+      "status": "active",
+      "trend": "stable",
+      "followers": 267843,
+      "tags": ["ambiente", "ecología", "indígenas", "deforestación"],
+      "resources": [
+        {
+          "title": "Mapa de territorios en riesgo",
+          "url": "https://ambientalismo.mx/mapa",
+          "type": "map"
+        },
+        {
+          "title": "Guía de activismo legal",
+          "url": "https://ambientalismo.mx/guia-legal",
+          "type": "guide"
+        }
+      ],
+      "socialMedia": {
+        "twitter": "@ActivismoAmb_MX",
+        "instagram": "@activismo.ambiental",
+        "facebook": "Activismo Ambiental México"
+      },
+      "createdAt": "2018-06-05T14:00:00Z",
+      "updatedAt": "2025-11-03T13:00:00Z"
+    },
+    {
+      "id": "mov-003",
+      "hashtag": "#DerechosMujer",
+      "title": "Movimiento de Derechos de Mujeres",
+      "description": "Lucha por igualdad de género, erradicación de violencia contra mujeres, equidad laboral y participación política. Incluye feminismo interseccional",
+      "summary": "Red de colectivos feministas exigiendo justicia de género y cambio estructural",
+      "status": "active",
+      "trend": "growing",
+      "followers": 412567,
+      "tags": ["feminismo", "género", "violencia", "igualdad"],
+      "resources": [
+        {
+          "title": "Línea de apoyo a mujeres",
+          "type": "phone",
+          "contact": "+52 800 111 2222"
+        },
+        {
+          "title": "Casa de acogida para víctimas",
+          "url": "https://mujeresenluta.org/apoyo",
+          "type": "shelter"
+        }
+      ],
+      "socialMedia": {
+        "twitter": "@DerechosMujer_MX",
+        "instagram": "@movimiento.mujeres.mx",
+        "tiktok": "@derechosmujer"
+      },
+      "createdAt": "2015-05-20T08:00:00Z",
+      "updatedAt": "2025-11-03T14:00:00Z"
+    },
+    {
+      "id": "mov-004",
+      "hashtag": "#TrabajoDigno",
+      "title": "Movimiento por Trabajo Digno",
+      "description": "Lucha por derechos laborales, salarios justos, seguridad social, reducción de jornada y protección de trabajadores vulnerables",
+      "summary": "Sindicatos y colectivos por transformación del mercado laboral mexicano",
+      "status": "active",
+      "trend": "stable",
+      "followers": 289456,
+      "tags": ["trabajo", "salarios", "derechos", "sindicatos"],
+      "resources": [
+        {
+          "title": "Asesoría laboral gratuita",
+          "url": "https://trabajodigno.mx/asesoria",
+          "type": "legal"
+        },
+        {
+          "title": "Base de datos de empleadores justos",
+          "url": "https://trabajodigno.mx/empleadores",
+          "type": "database"
+        }
+      ],
+      "socialMedia": {
+        "twitter": "@TrabajoDigno_MX",
+        "instagram": "@trabajo.digno.mx",
+        "youtube": "Movimiento Trabajo Digno"
+      },
+      "createdAt": "2016-03-10T12:00:00Z",
+      "updatedAt": "2025-11-03T11:00:00Z"
+    },
+    {
+      "id": "mov-005",
+      "hashtag": "#EducaciónPública",
+      "title": "Movimiento por Educación Pública",
+      "description": "Defensa de educación pública, incremento presupuestario, reforma curricular inclusiva y autonomía universitaria",
+      "summary": "Maestros, estudiantes y padres por educación de calidad y accesible",
+      "status": "active",
+      "trend": "growing",
+      "followers": 198765,
+      "tags": ["educación", "presupuesto", "reforma", "estudiantes"],
+      "resources": [
+        {
+          "title": "Propuesta de reforma educativa",
+          "url": "https://educacionpublica.mx/reforma",
+          "type": "document"
+        },
+        {
+          "title": "Directorio de escuelas públicas",
+          "url": "https://educacionpublica.mx/escuelas",
+          "type": "directory"
+        }
+      ],
+      "socialMedia": {
+        "twitter": "@EducacionPub_MX",
+        "instagram": "@educacion.publica.mx",
+        "tiktok": "@educacionpublica"
+      },
+      "createdAt": "2019-08-20T10:00:00Z",
+      "updatedAt": "2025-11-03T09:00:00Z"
+    },
+    {
+      "id": "mov-006",
+      "hashtag": "#SaludParaTodos",
+      "title": "Movimiento por Salud para Todos",
+      "description": "Lucha por acceso universal a medicinas, reforma del sistema de salud, investigación médica pública y derechos de pacientes",
+      "summary": "Médicos, pacientes y activistas por un sistema de salud justo e inclusivo",
+      "status": "active",
+      "trend": "stable",
+      "followers": 156234,
+      "tags": ["salud", "medicina", "derechos", "acceso"],
+      "resources": [
+        {
+          "title": "Plataforma de denuncia de falta de medicinas",
+          "url": "https://saludparatodos.org/denuncia",
+          "type": "platform"
+        },
+        {
+          "title": "Información sobre derechos de pacientes",
+          "url": "https://saludparatodos.org/derechos",
+          "type": "guide"
+        }
+      ],
+      "socialMedia": {
+        "twitter": "@SaludPara_MX",
+        "instagram": "@salud.para.todos.mx",
+        "facebook": "Salud Para Todos México"
+      },
+      "createdAt": "2020-04-01T14:00:00Z",
+      "updatedAt": "2025-11-03T12:00:00Z"
+    }
+  ],
+  "timestamp": "2025-11-03T15:00:00Z",
+  "version": "1.0",
+  "lastUpdated": "2025-11-03T15:00:00Z"
+}

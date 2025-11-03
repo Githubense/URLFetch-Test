@@ -1,0 +1,159 @@
+{
+  "petitions": [
+    {
+      "id": "pet-001",
+      "title": "Justicia para desaparecidos: reforma al sistema de búsqueda",
+      "excerpt": "Exigimos reforma integral a los protocolos de búsqueda de personas desaparecidas y mayor presupuesto para Comisiones Estatales",
+      "description": "Se requiere una reforma legislativa que:1) Cree protocolo nacional unificado 2) Asigne presupuesto específico 3) Permita participación de colectivos 4) Establezca plazos de respuesta",
+      "platform": "Change.org",
+      "externalLink": "https://www.change.org/p/justicia-desaparecidos-reforma",
+      "status": "active",
+      "urgency": "high",
+      "signatures": {
+        "current": 125847,
+        "goal": 150000
+      },
+      "tags": ["justicia", "desaparecidos", "derechos", "reforma"],
+      "region": "Nacional",
+      "organizer": "Colectivo Búsqueda Nacional",
+      "createdAt": "2025-08-15T10:00:00Z",
+      "updatedAt": "2025-11-03T14:30:00Z"
+    },
+    {
+      "id": "pet-002",
+      "title": "Reforma LGBTQ+ en educación pública",
+      "excerpt": "Inclusión de educación integral en sexualidad y identidad de género en plan de estudios de primaria y secundaria",
+      "description": "Petición para que el gobierno implemente currículo inclusivo que: 1) Enseñe respeto a la diversidad 2) Combata bullying 3) Proteja derechos de menores LGBTQ+ 4) Capacite docentes",
+      "platform": "Local",
+      "externalLink": "https://educacionlgbtq.mx/reforma",
+      "status": "active",
+      "urgency": "high",
+      "signatures": {
+        "current": 89543,
+        "goal": 100000
+      },
+      "tags": ["educación", "LGBTQ+", "inclusión", "derechos"],
+      "region": "CDMX",
+      "organizer": "Red LGBTQ+ por la Educación",
+      "createdAt": "2025-09-01T08:00:00Z",
+      "updatedAt": "2025-11-03T13:00:00Z"
+    },
+    {
+      "id": "pet-003",
+      "title": "Protección de bosques en Yucatán",
+      "excerpt": "Detener deforestación y megaproyectos que destruyen ecosistemas de cenotes. Proteger territorios indígenas",
+      "description": "Se solicita: 1) Cancelar proyectos de desarrollo invasivo 2) Crear reserva ambiental 3) Consulta previa con comunidades indígenas 4) Monitoreo ambiental permanente",
+      "platform": "Change.org",
+      "externalLink": "https://www.change.org/p/bosques-yucatan",
+      "status": "active",
+      "urgency": "medium",
+      "signatures": {
+        "current": 45238,
+        "goal": 75000
+      },
+      "tags": ["ambiente", "deforestación", "indígenas", "cenotes"],
+      "region": "Yucatán",
+      "organizer": "Frente Ecologista Yucatán",
+      "createdAt": "2025-08-01T12:00:00Z",
+      "updatedAt": "2025-11-03T11:00:00Z"
+    },
+    {
+      "id": "pet-004",
+      "title": "Aumento de salario mínimo para trabajadores del hogar",
+      "excerpt": "Exigir salario justo, seguridad social y prestaciones para trabajadores domésticos",
+      "description": "Petición para que el gobierno aumente salario mínimo para trabajadores domésticos y garantice: 1) Seguridad social 2) Contrato escrito 3) Días de descanso 4) Protección legal",
+      "platform": "Local",
+      "externalLink": "https://trabajodigno.mx/hogar",
+      "status": "active",
+      "urgency": "medium",
+      "signatures": {
+        "current": 67823,
+        "goal": 100000
+      },
+      "tags": ["trabajo", "derechos", "salarios", "mujeres"],
+      "region": "Nacional",
+      "organizer": "Sindicato de Trabajadoras del Hogar",
+      "createdAt": "2025-07-20T14:00:00Z",
+      "updatedAt": "2025-11-03T12:00:00Z"
+    },
+    {
+      "id": "pet-005",
+      "title": "Transparencia en gastos de funcionarios públicos",
+      "excerpt": "Publicar información detallada sobre gastos, viáticos y privilegios de servidores públicos",
+      "description": "Exigir que el gobierno publique: 1) Gastos mensuales de funcionarios 2) Uso de recursos 3) Contratos y proveedores 4) Viáticos y comisiones",
+      "platform": "Change.org",
+      "externalLink": "https://www.change.org/p/transparencia-funcionarios",
+      "status": "active",
+      "urgency": "low",
+      "signatures": {
+        "current": 34214,
+        "goal": 50000
+      },
+      "tags": ["transparencia", "corrupción", "rendición", "cuentas"],
+      "region": "Nacional",
+      "organizer": "Ciudadanía Vigilante",
+      "createdAt": "2025-09-10T10:00:00Z",
+      "updatedAt": "2025-11-03T10:00:00Z"
+    },
+    {
+      "id": "pet-006",
+      "title": "Internet rural para comunidades marginadas",
+      "excerpt": "Expandir cobertura de internet de banda ancha a zonas rurales para acceso a educación y servicios",
+      "description": "Petición para que el gobierno: 1) Invierta en infraestructura rural 2) Subsidie costos de conectividad 3) Garantice velocidad mínima 4) Cree programas de capacitación",
+      "platform": "Local",
+      "externalLink": "https://internetrural.mx/peticion",
+      "status": "active",
+      "urgency": "low",
+      "signatures": {
+        "current": 52134,
+        "goal": 80000
+      },
+      "tags": ["tecnología", "rural", "educación", "acceso"],
+      "region": "Nacional",
+      "organizer": "Colectivo Digital Rural",
+      "createdAt": "2025-08-25T08:00:00Z",
+      "updatedAt": "2025-11-03T09:00:00Z"
+    },
+    {
+      "id": "pet-007",
+      "title": "Prohibición de plaguicidas tóxicos",
+      "excerpt": "Prohibir uso de plaguicidas cancerígenos como el glifosato en agricultura mexicana",
+      "description": "Solicitar: 1) Prohibición inmediata de químicos tóxicos 2) Transición a agricultura orgánica 3) Apoyo a agricultores 4) Monitoreo de salud",
+      "platform": "Change.org",
+      "externalLink": "https://www.change.org/p/prohibicion-plaguicidas",
+      "status": "active",
+      "urgency": "high",
+      "signatures": {
+        "current": 143567,
+        "goal": 200000
+      },
+      "tags": ["salud", "ambiente", "agricultura", "tóxicos"],
+      "region": "Nacional",
+      "organizer": "Médicos por la Salud Ambiental",
+      "createdAt": "2025-07-01T10:00:00Z",
+      "updatedAt": "2025-11-03T15:00:00Z"
+    },
+    {
+      "id": "pet-008",
+      "title": "Reconocimiento legal de uniones del mismo sexo",
+      "excerpt": "Igualdad de derechos civiles para parejas del mismo sexo en todos los estados",
+      "description": "Exigir: 1) Reforma al código civil en estados sin reconocimiento 2) Igualdad en adopción 3) Herencia y seguridad social 4) Protección contra discriminación",
+      "platform": "Local",
+      "externalLink": "https://matrimonioigual.mx/reforma",
+      "status": "active",
+      "urgency": "medium",
+      "signatures": {
+        "current": 156234,
+        "goal": 200000
+      },
+      "tags": ["LGBTQ+", "derechos", "matrimonio", "igualdad"],
+      "region": "Nacional",
+      "organizer": "Frente Nacional Matrimonio Igualitario",
+      "createdAt": "2025-06-01T12:00:00Z",
+      "updatedAt": "2025-11-03T14:00:00Z"
+    }
+  ],
+  "timestamp": "2025-11-03T15:00:00Z",
+  "version": "1.0",
+  "lastUpdated": "2025-11-03T15:00:00Z"
+}

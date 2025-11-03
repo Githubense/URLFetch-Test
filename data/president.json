@@ -1,0 +1,177 @@
+{
+  "president": {
+    "id": "pres-001",
+    "name": "Claudia Sheinbaum Pardo",
+    "title": "Presidenta de los Estados Unidos Mexicanos",
+    "role": "Jefa del Ejecutivo Federal",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Claudia_Sheinbaum_Pardo_%282023%29.jpg/400px-Claudia_Sheinbaum_Pardo_%282023%29.jpg",
+    "bio": "Claudia Sheinbaum es una política, científica y activista mexicana. Fue Jefa de Gobierno de la Ciudad de México de 2018 a 2023. Es la primera mujer presidenta electa de México, asumiendo el cargo el 1 de octubre de 2024",
+    "verified": true,
+    "background": {
+      "education": "Doctorado en Física, UNAM",
+      "career": "Investigadora, Política, Activista ambiental",
+      "birthDate": "1953-06-25",
+      "birthPlace": "Ciudad de México"
+    },
+    "contact": {
+      "website": "https://www.gob.mx/presidencia",
+      "email": "contacto@presidencia.gob.mx",
+      "phone": "+52 55 2018 0000",
+      "address": "Palacio Nacional, Plaza de la Constitución s/n, Centro Histórico, CDMX"
+    },
+    "socialAccounts": {
+      "twitter": {
+        "handle": "@Claudiashein",
+        "url": "https://twitter.com/Claudiashein",
+        "followers": 5234567
+      },
+      "instagram": {
+        "handle": "claudia_sheinbaum",
+        "url": "https://instagram.com/claudia_sheinbaum",
+        "followers": 3456789
+      },
+      "facebook": {
+        "page": "Claudia Sheinbaum Oficial",
+        "url": "https://facebook.com/ClaudiaSheinbaumOficial",
+        "followers": 8765432
+      },
+      "tiktok": {
+        "handle": "@claudiasheinbaum",
+        "url": "https://tiktok.com/@claudiasheinbaum",
+        "followers": 2345678
+      }
+    },
+    "office": {
+      "name": "Presidencia de la República",
+      "officialWebsite": "https://www.gob.mx/presidencia",
+      "address": "Palacio Nacional, CDMX",
+      "phone": "+52 55 2018 0000"
+    },
+    "priorities": [
+      "Justicia y seguridad pública",
+      "Reducción de desigualdad",
+      "Cuidado del medio ambiente",
+      "Reformas al sistema de justicia",
+      "Apoyo a trabajadores vulnerables"
+    ],
+    "initiatives": [
+      {
+        "name": "Plan Nacional de Paz y Seguridad",
+        "description": "Estrategia integral contra violencia e inseguridad",
+        "status": "en ejecución",
+        "url": "https://gob.mx/inicie/plan-paz-seguridad"
+      },
+      {
+        "name": "Programa de Bienestar",
+        "description": "Apoyo directo a adultos mayores, discapacitados e indígenas",
+        "status": "activo",
+        "url": "https://gob.mx/bienestar"
+      },
+      {
+        "name": "Reforma Judicial",
+        "description": "Transformación del sistema de justicia mexicano",
+        "status": "en proceso",
+        "url": "https://gob.mx/reforma-judicial"
+      }
+    ],
+    "cabinet": {
+      "total": 15,
+      "women": 8,
+      "men": 7,
+      "indigenous": 2
+    },
+    "achievements": [
+      "Primera mujer presidenta electa de México",
+      "Científica de trayectoria reconocida internacionalmente",
+      "Activista ambiental y de derechos humanos",
+      "Implementó polítticas de equidad de género como Jefa de Gobierno"
+    ],
+    "timeline": [
+      {
+        "date": "2024-10-01",
+        "event": "Toma de posesión como Presidenta de México"
+      },
+      {
+        "date": "2024-06-02",
+        "event": "Elección de Claudia Sheinbaum como Presidenta"
+      },
+      {
+        "date": "2018-12-05",
+        "event": "Toma de posesión como Jefa de Gobierno de CDMX"
+      }
+    ],
+    "press": {
+      "officialChannel": "https://www.gob.mx/presidencia/prensa",
+      "briefings": "Conferencias de prensa matutinas, lunes a viernes a las 7:00 AM",
+      "mediaContacts": "+52 55 2018 0000 ext. 1234"
+    },
+    "petitions": {
+      "total": 342,
+      "pending": 45,
+      "responded": 297
+    },
+    "createdAt": "2024-10-01T12:00:00Z",
+    "updatedAt": "2025-11-03T14:00:00Z"
+  },
+  "cabinet": [
+    {
+      "id": "cab-001",
+      "name": "Adán Augusto López Hernández",
+      "position": "Secretario de Gobernación",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Ad%C3%A1n_Augusto_L%C3%B3pez_%282023%29.jpg/400px-Ad%C3%A1n_Augusto_L%C3%B3pez_%282023%29.jpg",
+      "bio": "Político y abogado mexicano, experto en relaciones parlamentarias",
+      "verified": true,
+      "phone": "+52 55 2018 0000",
+      "email": "contacto@gob.mx",
+      "socialAccounts": {
+        "twitter": "@adan_augusto",
+        "instagram": "@adan_augusto"
+      }
+    },
+    {
+      "id": "cab-002",
+      "name": "Ariadna Montiel Reyes",
+      "position": "Secretaria de Bienestar",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Ariadna_Montiel.jpg/400px-Ariadna_Montiel.jpg",
+      "bio": "Política y asistente social, especialista en programas de desarrollo social",
+      "verified": true,
+      "phone": "+52 55 2018 0000",
+      "email": "contacto@gob.mx",
+      "socialAccounts": {
+        "twitter": "@ariadnamontiel",
+        "instagram": "@ariadna.montiel"
+      }
+    },
+    {
+      "id": "cab-003",
+      "name": "Juan Ramón de la Fuente",
+      "position": "Secretario de Relaciones Exteriores",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Juan_Ram%C3%B3n_de_la_Fuente_%282023%29.jpg/400px-Juan_Ram%C3%B3n_de_la_Fuente_%282023%29.jpg",
+      "bio": "Diplomático y académico, experto en relaciones internacionales",
+      "verified": true,
+      "phone": "+52 55 2018 0000",
+      "email": "contacto@gob.mx",
+      "socialAccounts": {
+        "twitter": "@jrdelafuente",
+        "instagram": "@juan_ramon_relext"
+      }
+    },
+    {
+      "id": "cab-004",
+      "name": "Rogelio Ramírez de la O",
+      "position": "Secretario de Hacienda y Crédito Público",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Rogelio_Ram%C3%ADrez_de_la_O_%282023%29.jpg/400px-Rogelio_Ram%C3%ADrez_de_la_O_%282023%29.jpg",
+      "bio": "Economista y funcionario público, especialista en finanzas públicas",
+      "verified": true,
+      "phone": "+52 55 2018 0000",
+      "email": "contacto@gob.mx",
+      "socialAccounts": {
+        "twitter": "@rogreliaramirz",
+        "instagram": "@rogelio_economia"
+      }
+    }
+  ],
+  "timestamp": "2025-11-03T15:00:00Z",
+  "version": "1.0",
+  "lastUpdated": "2025-11-03T15:00:00Z"
+}
